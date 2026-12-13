@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Автономный интерактивный самоучитель по AI-инженерии: уроки, практические задания и экзамены. Работает в одном HTML-файле.
+
+**EN.** Standalone interactive AI engineering course with lessons, exercises and exams, contained in one HTML file.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/ai-path) · [Открыть / Open](https://genocide12.github.io/ai-path/)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 <div align="center">
 
 <img src="banner.png" alt="Путь AI-инженера" width="880">
